@@ -1,6 +1,6 @@
 {
   "beta": {
-    "launcher": [],
+    "launcher": ["An experimental Android launcher can check your own disc images for Colosseum and XD."],
     "game": []
   },
   "releases": [
